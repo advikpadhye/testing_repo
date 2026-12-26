@@ -6,4 +6,3 @@ jobs:
     steps:
       - name: "welcome"
         run: echo "Welcome to India - My First GitHub Actions Workflow"
-        
