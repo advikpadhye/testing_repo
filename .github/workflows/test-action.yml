@@ -1,0 +1,9 @@
+name: first-workflow
+on: workflow_dispatch
+jobs:
+  first-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "welcome"
+        run: echo "welcome to the India"
+        
