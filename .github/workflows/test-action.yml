@@ -1,8 +1,14 @@
 name: first-workflow
-on: workflow_dispatch
+on: push
 jobs:
   first-jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "welcome"
-        run: echo "Welcome to India - My First GitHub Actions Workflow"
+        run: echo "Welcome to nagpur - My First GitHub Actions Workflow"
+  
+  second-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "this is the 2nd task my"
+        run: echo "this is the 2nd task"
