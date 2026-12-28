@@ -1,0 +1,15 @@
+name: "validate file"
+on: push
+jobs:
+  validate-file:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout the code
+        uses: actions/checkout@v4
+
+      - name: validate html file
+        run: test -f index.html
+
+      - name: validate the script.js file
+        run: test -f script.js
