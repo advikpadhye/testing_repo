@@ -1,6 +1,6 @@
 
 // Display welcome message
-console.log("Welcome to My DevOps Learning!");
+console.log("Welcome to My DevOps Learning!")
 
 // Function to display a message
 function welcomeUser() {
